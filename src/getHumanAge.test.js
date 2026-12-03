@@ -22,20 +22,27 @@ describe('getHumanAge', () => {
     expect(getHumanAge(14, 14)).toEqual([0, 0]);
   });
 
-  test('should return 1 for each animal at ages 15 to 24 exclusive', () => {
+  test('should return [1, 1] when both ages are 15', () => {
     expect(getHumanAge(15, 15)).toEqual([1, 1]);
-    expect(getHumanAge(22, 23.5)).toEqual([1, 1]);
+  });
+
+  test('should return [1, 1] when both ages are 23', () => {
+    expect(getHumanAge(23, 23)).toEqual([1, 1]);
   });
 
   test('should return 2 for each animal at age 24', () => {
     expect(getHumanAge(24, 24)).toEqual([2, 2]);
   });
 
+  test('should return 2 for each animal at age 27', () => {
+    expect(getHumanAge(27, 27)).toEqual([2, 2]);
+  });
+
   test('should return [3, 2] when both ages are 28', () => {
     expect(getHumanAge(28, 28)).toEqual([3, 2]);
   });
 
-  test("should return [3, 3] when cat's age is 28 and dog's age is 29", () => {
-    expect(getHumanAge(28, 29)).toEqual([3, 3]);
+  test('should return [21, 17] when both ages are 100', () => {
+    expect(getHumanAge(100, 100)).toEqual([21, 17]);
   });
 });
