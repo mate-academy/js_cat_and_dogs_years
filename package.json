@@ -1,3 +1,4 @@
+
 {
   "name": "get-human-age",
   "version": "1.0.0",
@@ -6,7 +7,7 @@
   "scripts": {
     "init": "mate-scripts init",
     "start": "mate-scripts start",
-    "format": "prettier --ignore-path .prettierignore --write './src/**/*.js'",
+    "format": "prettier --ignore-path .prettierignore --write \"./src/**/*.js\"",
     "lint": "npm run format && mate-scripts lint",
     "test:only": "mate-scripts test",
     "update": "mate-scripts update",
