@@ -1,5 +1,3 @@
-getHumanAge.test
- · JS
 'use strict';
 
 describe('getHumanAge', () => {
