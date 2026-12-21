@@ -23,6 +23,7 @@ describe('getHumanAge', () => {
   });
 
   test('should add a cat year every 4 years after 24', () => {
+    expect(getHumanAge(28, 28)).toEqual([3, 2]);
     expect(getHumanAge(28, 0)).toEqual([3, 0]);
     expect(getHumanAge(31, 0)).toEqual([3, 0]);
     expect(getHumanAge(32, 0)).toEqual([4, 0]);
