@@ -27,6 +27,10 @@ describe('getHumanAge', () => {
     expect(getHumanAge(24, 24)).toEqual([2, 2]);
   });
 
+  test('should return [2, 2] when animals are 27 years old', () => {
+    expect(getHumanAge(27, 27)).toEqual([2, 2]);
+  });
+
   test('should calculate cat and dog ages differently', () => {
     expect(getHumanAge(28, 28)).toEqual([3, 2]);
   });
